@@ -4,7 +4,7 @@ import React, { useState, useCallback, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useTranslations } from 'next-intl';
-import { Search, Menu, X, Command, Github } from 'lucide-react';
+import { Search, Menu, X, Command, Github, Radar, Wrench, Compass } from 'lucide-react';
 import { type Locale } from '@/lib/i18n/config';
 import { Button } from '@/components/ui/Button';
 import { RecentFilesDropdown } from '@/components/common/RecentFilesDropdown';
@@ -12,6 +12,7 @@ import { searchTools, SearchResult } from '@/lib/utils/search';
 import { getToolContent } from '@/config/tool-content';
 import { getAllTools } from '@/config/tools';
 import { ThemeToggle } from '@/components/ui/ThemeToggle';
+import { LanguageSelector } from './LanguageSelector';
 import { UpdateCheckButton } from '@/components/common/UpdateCheckButton';
 
 export interface HeaderProps {
@@ -155,6 +156,12 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
     };
     return icons[category] || '📄';
   };
+
+  const sisterLinks = [
+    { href: 'https://ip-go.com', label: 'IP查询', Icon: Radar },
+    { href: 'https://99688988.xyz', label: 'IT工具', Icon: Wrench },
+    { href: 'https://kjgx.168668520.xyz', label: '导航', Icon: Compass },
+  ];
 
   const navItems = [
     { href: `/${locale}`, label: t('navigation.home') },
@@ -330,6 +337,21 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
               }}
             />
 
+            {/* Sister Sites */}
+            {sisterLinks.map(({ href, label, Icon }) => (
+              <a
+                key={href}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={label}
+                className="hidden lg:flex items-center justify-center h-9 w-9 rounded-lg text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))/0.5] transition-all"
+                aria-label={label}
+              >
+                <Icon className="h-5 w-5" aria-hidden="true" />
+              </a>
+            ))}
+
             {/* Update Check Button */}
             <UpdateCheckButton />
 
@@ -347,8 +369,8 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
             {/* Theme Toggle */}
             <ThemeToggle />
 
-            {/* Language Selector placeholder */}
-            <div id="language-selector-slot" />
+            {/* Language Selector */}
+            <LanguageSelector currentLocale={locale} />
 
             {/* Mobile Menu Toggle */}
             <Button
@@ -401,6 +423,21 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
                   </li>
                 );
               })}
+              {/* Sister Sites in Mobile Menu */}
+              {sisterLinks.map(({ href, label, Icon }) => (
+                <li key={href}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 px-4 py-3 text-base font-medium text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] rounded-lg transition-colors"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                    {label}
+                  </a>
+                </li>
+              ))}
               {/* GitHub Link in Mobile Menu */}
               <li>
                 <a
