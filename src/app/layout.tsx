@@ -24,6 +24,13 @@ export default function RootLayout({
       <head>
         <meta charSet="utf-8" />
         <meta name="color-scheme" content="light dark" />
+        <meta name="google-adsense-account" content="ca-pub-7982305875180871" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7982305875180871"
+          crossOrigin="anonymous"
+          data-overlays="bottom"
+        />
         <style dangerouslySetInnerHTML={{ __html: 'html{scrollbar-gutter:stable}' }} />
         <script
           dangerouslySetInnerHTML={{

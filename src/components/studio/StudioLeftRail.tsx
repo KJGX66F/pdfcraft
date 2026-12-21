@@ -296,7 +296,7 @@ export const StudioLeftRail: React.FC<StudioLeftRailProps> = ({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder={isZh ? '搜索全部 67+ 工具 (快捷键: /)...' : 'Search 67+ tools (Press /)...'}
+              placeholder={isZh ? '搜索全部 132+ 工具 (快捷键: /)...' : 'Search 132+ tools (Press /)...'}
               data-testid="studio-tool-search"
               className="w-full pl-8 pr-10 py-1.5 text-xs rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] placeholder:text-[hsl(var(--color-muted-foreground)/0.7)] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary)/0.25)] focus:border-[hsl(var(--color-primary))] transition-all"
             />

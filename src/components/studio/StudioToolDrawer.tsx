@@ -242,7 +242,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
   const validLocale = (locale as Locale) || 'en';
   const isZh = typeof validLocale === 'string' && validLocale.toLowerCase().startsWith('zh');
 
-  // Dynamic tool-specific options (aligned across all 67+ tools)
+  // Dynamic tool-specific options (aligned across all 132+ tools)
   const [dynamicOptions, setDynamicOptions] = useState<Record<string, any>>({});
   const handleDynamicOptionChange = (key: string, value: any) => {
     setDynamicOptions((prev) => ({ ...prev, [key]: value }));

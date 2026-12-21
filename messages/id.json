@@ -1013,7 +1013,7 @@
       "features": {
         "operations": {
           "question": "Operasi PDF apa saja yang dapat saya lakukan?",
-          "answer": "PDFCraft menawarkan 67+ alat termasuk: gabungkan, bagi, kompres, konversi (ke/dari gambar, teks, JSON), edit, anotasi, tanda tangan, tambah tanda air, enkripsi/dekripsi, OCR, dan banyak lagi."
+          "answer": "PDFCraft menawarkan 132+ alat termasuk: gabungkan, bagi, kompres, konversi (ke/dari gambar, teks, JSON), edit, anotasi, tanda tangan, tambah tanda air, enkripsi/dekripsi, OCR, dan banyak lagi."
         },
         "merge": {
           "question": "Bisakah saya menggabungkan beberapa file PDF?",
@@ -1228,7 +1228,7 @@
       },
       "powerful": {
         "title": "Alat yang Kuat",
-        "description": "67+ alat PDF profesional untuk semua kebutuhan Anda."
+        "description": "132+ alat PDF profesional untuk semua kebutuhan Anda."
       }
     },
     "popularTools": {

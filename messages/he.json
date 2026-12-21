@@ -6,7 +6,7 @@
     },
     "tools": {
       "title": "All PDF Tools",
-      "description": "Browse all 67+ professional PDF tools. Merge, split, compress, convert, edit, and secure your PDF files for free."
+      "description": "Browse all 132+ professional PDF tools. Merge, split, compress, convert, edit, and secure your PDF files for free."
     },
     "about": {
       "title": "About",
@@ -1027,7 +1027,7 @@
       "features": {
         "operations": {
           "question": "What PDF operations can I perform?",
-          "answer": "PDFCraft offers 67+ tools including: merge, split, compress, convert (to/from images, text, JSON), edit, annotate, sign, add watermarks, encrypt/decrypt, OCR, and many more."
+          "answer": "PDFCraft offers 132+ tools including: merge, split, compress, convert (to/from images, text, JSON), edit, annotate, sign, add watermarks, encrypt/decrypt, OCR, and many more."
         },
         "merge": {
           "question": "Can I merge multiple PDF files?",
@@ -1242,7 +1242,7 @@
       },
       "powerful": {
         "title": "Powerful Tools",
-        "description": "67+ professional PDF tools for all your needs."
+        "description": "132+ professional PDF tools for all your needs."
       }
     },
     "popularTools": {

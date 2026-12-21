@@ -32,8 +32,8 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
     },
     {
       icon: Eye,
-      title: 'No Tracking',
-      description: 'We don\'t track your file contents or personal information. Your documents remain private.',
+      title: 'Private Files',
+      description: 'We don\'t track or upload your file contents. Your documents remain private on your device.',
     },
   ];
 
@@ -89,7 +89,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto prose prose-lg">
               <p className="text-sm text-[hsl(var(--color-muted-foreground))] mb-8">
-                Last updated: December 2024
+                Last updated: December 2026
               </p>
 
               <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
@@ -159,28 +159,35 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 5. Cookies
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
-                We use minimal cookies for essential functionality:
+                We and our advertising partner use cookies for essential functionality,
+                preferences, and advertising:
               </p>
               <ul className="list-disc pl-6 space-y-2 text-[hsl(var(--color-muted-foreground))] mb-4">
                 <li><strong>Essential cookies:</strong> Required for the website to function properly</li>
                 <li><strong>Preference cookies:</strong> Remember your settings like language preference</li>
+                <li><strong>Advertising cookies:</strong> Google AdSense may use cookies and similar technologies to serve, personalize, and measure ads, including ads based on your visits to this and other websites</li>
               </ul>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
-                We do not use tracking cookies or advertising cookies.
+                You can manage or opt out of personalized advertising in your Google Ads
+                Settings, and you can block or delete cookies in your browser settings.
+                Blocking cookies may affect some site preferences, but PDF processing
+                still happens locally in your browser.
               </p>
 
               <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 6. Third-Party Services
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
-                {t('common.brand')} does not share your data with third parties. We do not use:
+                {t('common.brand')} does not sell your files or share your documents with
+                third parties. We use Google AdSense to display advertising. Google and
+                its partners may collect or receive information such as cookie identifiers,
+                IP address, browser and device information, and pages visited, in order to
+                serve and measure ads. This advertising data does not include the contents
+                of PDF files you process with our tools.
               </p>
-              <ul className="list-disc pl-6 space-y-2 text-[hsl(var(--color-muted-foreground))] mb-4">
-                <li>Third-party analytics that track individual users</li>
-                <li>Advertising networks</li>
-                <li>Social media tracking pixels</li>
-                <li>External file processing services</li>
-              </ul>
+              <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
+                We do not use external file processing services for your documents.
+              </p>
 
               <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 7. Data Security
