@@ -240,7 +240,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
           </nav>
 
           {/* Right side actions */}
-          <div className="flex flex-1 items-center justify-end gap-3">
+          <div className="flex flex-1 items-center justify-end gap-1 sm:gap-3">
             {/* Search */}
             {showSearch && (
               <div className="relative" ref={searchContainerRef}>
@@ -327,6 +327,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
             )}
 
             {/* Recent Files Dropdown */}
+            <div className="hidden md:block">
             <RecentFilesDropdown
               locale={locale}
               translations={{
@@ -336,6 +337,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
                 processedWith: t('recentFiles.processedWith') || 'Processed with',
               }}
             />
+            </div>
 
             {/* Sister Sites */}
             {sisterLinks.map(({ href, label, Icon }) => (
@@ -353,7 +355,9 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
             ))}
 
             {/* Update Check Button */}
-            <UpdateCheckButton />
+            <div className="hidden md:block">
+              <UpdateCheckButton />
+            </div>
 
             {/* GitHub Repository Link */}
             <a
@@ -367,7 +371,9 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
             </a>
 
             {/* Theme Toggle */}
-            <ThemeToggle />
+            <div className="hidden md:block">
+              <ThemeToggle />
+            </div>
 
             {/* Language Selector */}
             <LanguageSelector currentLocale={locale} />
@@ -438,6 +444,11 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
                   </a>
                 </li>
               ))}
+              {/* Theme Toggle in Mobile Menu */}
+              <li className="flex items-center gap-3 px-4 py-3 text-base font-medium text-[hsl(var(--color-foreground))]">
+                <ThemeToggle />
+                <span>深色模式</span>
+              </li>
               {/* GitHub Link in Mobile Menu */}
               <li>
                 <a
